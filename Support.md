@@ -1,0 +1,3 @@
+If you have found an issue with Sleeky, please open an issue on GitHub. I will respond as soon as I can! I am pretty active, so you won't have to wait too long :)  
+If you have a feature request feel free to open an issue, create a pull request, send me an [email](http://flynntes.com/contact) or [tweet me](http://twitter.com/flynntes)!  
+If you have a question or something else, best to send me an [email](http://flynntes.com/contact) or [tweet me](http://twitter.com/flynntes).
