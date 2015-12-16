@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/Flynntes/Sleeky/master/assets/img/logo-small.png)  
+![Sleeky logo](https://raw.githubusercontent.com/Flynntes/Sleeky/master/assets/img/logo-small.png)  
 
 ***
 
