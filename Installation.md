@@ -1,10 +1,8 @@
-
-1. Grab a copy of [YOURLS](https://github.com/YOURLS/YOURLS/releases), upload and get it installed. Make sure it is working before you begin installing Sleeky. If you already have it install, that's fine, you can just skip this step.
-
-2. Grab a copy of Sleeky (duh). Get the latest version from [here](https://github.com/Flynntes/Sleeky/releases/latest).
-
-3. Unzip the Sleeky archive and open config.php. Make sure you change all the values to suit your site. More details on this can be found inside that file.
-
-4. Copy all the Sleeky files into the root of your YOURLS install. Note: You may have to overwrite the readme license contained in the YOURLS directory.
-
-**Done!** Everything should be ready to go!
+1. Get a YOURLS install up and running.
+2. Clone this repo.
+2. Move the contents of the `sleeky-frontend` directory to the root of your YOURLS installation.
+3. Open the config.php file and change the values to suit.
+*Sleeky frontend is now installed a ready*
+4. Move the `sleeky-backend` folder to the `user/plugins/` folder of your YOURLS installation.
+5. Activate the plugin in the YOURLS admin area (`example.com/admin/plugins.php`). The plugin will show as Sleeky Backend.
+6. Done. Sleeky is now installed
