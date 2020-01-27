@@ -1,1 +1,1 @@
-Welcome to the Sleeky wiki! Comment ca va en la casa des los papel jajajaja humour 
+Welcome to the Sleeky wiki!
